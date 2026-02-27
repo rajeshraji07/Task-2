@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio Data Form</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+        }
+
+        .form-box {
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 5px solid black;
+            border-radius: 5px;
+            background-color: white;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+            margin-bottom: 10px;
+            background-color:pink
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            background-color: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-box">
+
+    <center><h1>BIO DATA FORM</h1></center>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Age:</label>
+        <input type="number" placeholder="Enter your age" required>
+
+        <label>Date of Birth:</label>
+        <input type="date">
+
+        <label>Mobile number </label>
+        <input type="number" placeholder="Enter your number" required>
+
+        <label> Gmail</label>
+      <input type="email" placeholder="Enter your mail" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Gender</label>
+        <select>
+        <option placeholder="Enter your Gender" aria-required="true"> 
+        <option>Male</option >
+        <option>Female</option>
+       </option>
+        </select>
+         
+       <label><time datetime="shift time">Shift time</time></label>
+       <input type="time">
+        <button type="submit">Submit</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
